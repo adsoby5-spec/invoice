@@ -1,5 +1,9 @@
 export type DocumentType = 'INVOICE' | 'CHALLAN';
 
+export type PreviewMode = 'auto-fit' | 'responsive';
+
+export type ViewportPreview = 'auto' | 'mobile';
+
 export interface InvoiceItem {
   id: string;
   description: string;
